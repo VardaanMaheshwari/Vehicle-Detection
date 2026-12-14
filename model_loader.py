@@ -18,7 +18,7 @@ def load_model(model_name: str) -> YOLO:
     auto-download, then sweeps stray weights into ``weights/``.
     """
     path = config.resolve_model_path(model_name)
-    model = YOLO(path)
+    model = YOLO(path, task="detect")
     config.sweep_stray_weights()
     return model
 
@@ -50,6 +50,6 @@ def load_fresh_model(task: str, model_name: str | None = None) -> YOLO:
     """
     name = model_name or config.DETECTION_MODEL
     path = config.resolve_model_path(name)
-    m = YOLO(path)
+    m = YOLO(path, task="detect")
     config.sweep_stray_weights()
     return m
