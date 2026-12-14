@@ -7,3 +7,4 @@ Pillow
 yt-dlp
 lapx
 streamlit-webrtc
+onnxruntime
