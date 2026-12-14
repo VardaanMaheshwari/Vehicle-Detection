@@ -48,6 +48,7 @@ VIDEO_SOURCES = [SOURCE_STORED, SOURCE_YOUTUBE]
 # the weights/ prefix. Ultralytics auto-downloads any model not already present.
 DETECTION_MODELS = {
     "Indian Vehicle Detector": "indian_vehicle_yolo11n.pt",
+    "Indian Vehicle Detector (ONNX, faster on CPU)": "indian_vehicle_yolo11n.onnx",
     "YOLO26-nano (COCO, general)": "yolo26n.pt",
 }
 
